@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom styles (adjust to match Figma if needed) */
+body {
+  font-family: "Inter", sans-serif; /* Or match Figma font */
+}
